@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+html {
+    background: #07090f;
+}
+
+.messages::-webkit-scrollbar {
+    display: none;
+}
+
+.message-pop {
+    animation: message-pop 220ms ease-out both;
+}
+
+@keyframes message-pop {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
